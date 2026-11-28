@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KISAN AWAAZ - Farmer Voice Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌾 KISAN AWAAZ</h1>
+    <p>Your voice. Your farm. Your information.</p>
+  </header>
+
+  <main class="container">
+    <h2>నమస్కారం రైతు సోదరా!</h2>
+    <p>Speak to know groundnut market prices.</p>
+
+    <label for="language">Choose your language</label>
+    <select id="language">
+      <option value="te-IN">తెలుగు (Telugu)</option>
+      <option value="en-IN">English</option>
+      <option value="hi-IN">हिन्दी (Hindi)</option>
+    </select>
+
+    <button id="micButton">🎤 Speak Now</button>
+
+    <p id="status">Press the microphone and speak.</p>
+
+    <div class="result">
+      <h3>Your question</h3>
+      <p id="question">Your spoken words will appear here.</p>
+
+      <h3>KISAN AWAAZ response</h3>
+      <p id="answer">Your answer will appear here.</p>
+    </div>
+
+    <p class="note">
+      Demonstration only: market prices below are sample data,
+      not live market quotations.
+    </p>
+  </main>
+
+  <footer>
+    Built for Indian farmers ❤️
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
